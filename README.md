@@ -1,5 +1,10 @@
 # ExamGen Studio
 
+**Mã nguồn** [GitHub](https://github.com/punpun1807/ExamGenStudio)  
+**Sản phẩm** Chờ triển khai trên Render  
+**Ứng dụng máy tính** [Tải bản Windows](https://github.com/punpun1807/ExamGenStudio/releases/latest)
+
+
 Ứng dụng demo đề tài 17 môn Toán rời rạc. Hệ thống sinh mã đề hoán vị, kiểm tra khoảng cách Hamming, bố trí ghế bằng DSATUR, chấm CSV và phân tích IRT 2PL.
 
 ## Mã nguồn
