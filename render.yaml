@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: examgen-studio
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: EXAMGEN_DB
+        value: /tmp/examgen.sqlite3

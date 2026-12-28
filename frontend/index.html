@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111e35">
+  <title>ExamGen Studio · Trung tâm khảo thí</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="ExamGen Studio, tổng quan">
+        <span class="brand-mark">
+          <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M20 3 36 12 20 21 4 12 20 3Z" fill="#7AB8FF"/>
+            <path d="m4 18 16 9 16-9v6L20 33 4 24v-6Z" fill="#4596F6"/>
+            <path d="m4 28 16 9 16-9" stroke="#A4D4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">ExamGen <b>Studio</b><small>ASSESSMENT WORKSPACE</small></span>
+      </a>
+      <div class="side-label">KHÔNG GIAN LÀM VIỆC</div>
+      <nav id="navigation" aria-label="Điều hướng chính"></nav>
+      <div class="side-label tools-label">CÔNG CỤ KHẢO THÍ</div>
+      <nav id="tools-navigation" aria-label="Công cụ khảo thí"></nav>
+      <div class="side-bottom">
+        <div class="local-card"><span class="local-indicator"></span><div><strong>Chế độ cục bộ</strong><small>Dữ liệu lưu trên máy</small></div></div>
+      </div>
+    </aside>
+    <div class="main-shell">
+      <header class="topbar">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Mở menu"></button>
+        <div class="breadcrumbs"><span>Không gian làm việc</span><i id="crumb-arrow"></i><strong id="crumb">Tổng quan</strong></div>
+        <div class="top-actions"><span class="online"><span></span> Hệ thống hoạt động</span><span class="avatar" title="Giảng viên">GV</span></div>
+      </header>
+      <main id="content" tabindex="-1"></main>
+      <footer class="footer"><span>ExamGen Studio</span><span>Không gian khảo thí · Toán rời rạc</span></footer>
+    </div>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal"></dialog>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

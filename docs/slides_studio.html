@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExamGen · Slide đề tài 17</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d2038;color:#eaf3ff;font:clamp(17px,2.1vw,25px)/1.45 "Segoe UI",Arial,sans-serif}
+main{background:linear-gradient(125deg,#102945,#17436d);min-height:calc(100dvh - 70px)}
+.slide{display:none;min-height:calc(100dvh - 70px);padding:5vh 8vw 6vh}
+.slide.active{display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-size:clamp(15px,1.4vw,20px);color:#a9d2ff;letter-spacing:.06em;font-weight:650;margin-bottom:18px}
+h1{font-size:clamp(48px,8vw,110px);line-height:1.05;margin:0 0 16px}
+h2{font-size:clamp(32px,4.5vw,64px);line-height:1.14;margin:0 0 24px}
+p{max-width:1050px;margin:10px 0}
+li{margin:12px 0}
+.accent,.big{color:#99d7ff}
+.big{font-size:clamp(30px,4.5vw,68px);font-weight:700;line-height:1.2}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.box{border-left:3px solid #75bdff;padding-left:22px}
+.seats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:450px}
+.seats span{padding:12px;text-align:center;color:#102945;background:#a6d3ff;border-radius:5px}
+.seats span:nth-child(2n){background:#a2e8cc}
+.seats span:nth-child(8n+5),.seats span:nth-child(8n+7){background:#ffd396}
+.seats span:nth-child(8n+6),.seats span:nth-child(8n+8){background:#d6bcff}
+nav{min-height:70px;display:flex;justify-content:center;align-items:center;gap:12px;padding:10px;background:#0d2038;font-size:16px;flex-wrap:wrap}
+button,select{border:0;border-radius:6px;padding:10px 15px;cursor:pointer;background:#d6e9ff;color:#123459;font:600 16px "Segoe UI",Arial,sans-serif}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,select:focus-visible{outline:3px solid #99d7ff;outline-offset:3px}
+#count{min-width:55px;text-align:center}
+@media(max-width:700px){.columns{grid-template-columns:1fr;gap:18px}.slide{padding:5vh 6vw}.big{font-size:clamp(25px,6vw,42px)}}
+@media print{body{background:white;color:#123459;font-size:18pt}main{background:white;min-height:0}.slide,.slide.active{display:block!important;min-height:0;height:175mm;padding:15mm;break-after:page}.slide:last-child{break-after:auto}nav{display:none}.accent,.big,.eyebrow{color:#175b9e}@page{size:A4 landscape;margin:0}}
+</style>
+</head>
+<body>
+<main>
+<section class="slide active">
+<div class="eyebrow">Slide 1 / 10 · Toán rời rạc · Đề tài 17</div>
+<h1>ExamGen Studio</h1>
+<p class="accent">Sinh đề thi hoán vị và sơ đồ chỗ ngồi</p>
+<p>Nhóm thực hiện · Quân và Minh</p>
+</section>
+<section class="slide">
+<div class="eyebrow">Slide 2 / 10 · Bài toán</div>
+<h2>Tổ chức nhiều mã đề nhất quán</h2>
+<ul><li>Chọn câu theo chủ đề và mức độ.</li><li>Đổi thứ tự câu và phương án, giữ đúng đáp án.</li><li>Xếp mã khác nhau ở ghế ngang, dọc và chéo.</li><li>Chấm phiếu theo mã và phân tích câu hỏi.</li></ul>
+</section>
+<section class="slide">
+<div class="eyebrow">Slide 3 / 10 · Hoán vị</div>
+<h2>Đo sự khác nhau giữa hai mã</h2>
+<div class="columns"><div class="box"><p>Hamming đếm vị trí khác nhau.</p><div class="big">ABCD → CADB</div><p>Khoảng cách bằng 4.</p></div><div class="box"><p>Fisher–Yates trộn thứ tự.</p><p>Kiểm tra từng cặp mã với ngưỡng d. Khi hết số lần thử, hệ thống báo nếu chưa đủ mã.</p></div></div>
+</section>
+<section class="slide">
+<div class="eyebrow">Slide 4 / 10 · Hoán vị mất thứ tự</div>
+<h2>Đếm hoán vị không có điểm bất động</h2>
+<div class="big">Dₙ = (n−1)(Dₙ₋₁ + Dₙ₋₂)</div>
+<p>D₀ = 1, D₁ = 0. Tỷ lệ Dₙ/n! tiến đến 1/e.</p>
+<p>Ví dụ n = 4 có 9 hoán vị mất thứ tự.</p>
+</section>
+<section class="slide">
+<div class="eyebrow">Slide 5 / 10 · Đồ thị</div>
+<h2>Bố trí ghế bằng tô màu</h2>
+<div class="columns"><div class="seats"><span>101</span><span>102</span><span>101</span><span>102</span><span>103</span><span>104</span><span>103</span><span>104</span><span>101</span><span>102</span><span>101</span><span>102</span></div>
+<div><p>Ghế kề ngang, dọc và chéo phải khác mã.</p><p>Khối 2 × 2 cần ít nhất 4 màu. DSATUR chọn đỉnh theo độ bão hòa.</p></div></div>
+</section>
+<section class="slide">
+<div class="eyebrow">Slide 6 / 10 · Sản phẩm</div>
+<h2>Luồng sử dụng</h2>
+<div class="big">Ngân hàng → Sinh đề</div>
+<div class="big">Xếp ghế → Chấm CSV</div>
+<p>Tải đề thi và đáp án PDF riêng. Kỳ thi và kết quả được lưu trong SQLite.</p>
+</section>
+<section class="slide">
+<div class="eyebrow">Slide 7 / 10 · IRT</div>
+<h2>Phân tích câu hỏi sau chấm</h2>
+<div class="big">P(θ) = 1 / (1 + e⁻ᵃ⁽θ⁻ᵇ⁾)</div>
+<p>a biểu thị độ phân biệt, b biểu thị độ khó. EM ước lượng tham số trên lưới năng lực.</p>
+<p>Giao diện hiển thị tỷ lệ đúng và đường cong của từng câu.</p>
+</section>
+<section class="slide">
+<div class="eyebrow">Slide 8 / 10 · Kiểm chứng</div>
+<h2>Kết quả thực nghiệm Studio</h2>
+<ul><li>3.000 câu, 24 mã, 12 câu mỗi mã. Khoảng cách nhỏ nhất 8, ngưỡng yêu cầu 3.</li><li>48 phiếu chấm khớp kết quả kỳ vọng. Có kiểm tra ghế kề và PDF.</li><li>IRT trên 2.000 thí sinh, 60 câu mô phỏng. Đối chiếu mirt: RMSE của a ≈ 0,0314, b ≈ 0,0500.</li></ul>
+</section>
+<section class="slide">
+<div class="eyebrow">Slide 9 / 10 · Giới hạn</div>
+<h2>Những điểm cần hoàn thiện</h2>
+<ul><li>Bộ tìm mã có giới hạn số lần thử, chưa bảo đảm tối ưu.</li><li>Câu hỏi mẫu cần được giảng viên thẩm định nội dung và mức độ.</li><li>IRT dùng ước lượng gần đúng. Kết quả phụ thuộc dữ liệu và cấu hình.</li><li>Dữ liệu lưu cục bộ trong SQLite.</li></ul>
+</section>
+<section class="slide">
+<div class="eyebrow">Slide 10 / 10 · Kết luận</div>
+<h2>Hoán vị, đồ thị và thống kê</h2>
+<p>ExamGen hỗ trợ sinh mã, kiểm tra khoảng cách, xếp ghế và chấm phiếu theo mã đề.</p>
+<p class="accent">Cảm ơn thầy cô và các bạn.</p>
+</section>
+</main>
+<nav aria-label="Điều hướng slide">
+<button id="prev" type="button">← Trước</button>
+<span id="count" aria-live="polite"></span>
+<button id="next" type="button">Sau →</button>
+<select id="jump" aria-label="Chuyển đến slide"></select>
+</nav>
+<script>
+const slides=Array.from(document.querySelectorAll('.slide'));
+const prev=document.getElementById('prev'),next=document.getElementById('next'),jump=document.getElementById('jump');
+let current=0;
+const titles=['Giới thiệu','Bài toán','Hoán vị','Hoán vị mất thứ tự','Đồ thị','Luồng sử dụng','IRT','Kiểm chứng','Giới hạn','Kết luận'];
+titles.forEach((title,i)=>{const opt=document.createElement('option');opt.value=i;opt.textContent=(i+1)+' · '+title;jump.appendChild(opt)});
+function show(n,writeHash=true){
+ current=Math.max(0,Math.min(slides.length-1,n));
+ slides.forEach((s,i)=>{s.classList.toggle('active',i===current);s.setAttribute('aria-hidden',String(i!==current))});
+ document.getElementById('count').textContent=(current+1)+' / '+slides.length;
+ prev.disabled=current===0;next.disabled=current===slides.length-1;jump.value=String(current);
+ if(writeHash) history.replaceState(null,'','#slide-'+(current+1));
+ window.scrollTo(0,0);
+}
+function fromHash(){const match=location.hash.match(/^#slide-(\d+)$/);show(match?Number(match[1])-1:0,false)}
+prev.onclick=()=>show(current-1);next.onclick=()=>show(current+1);jump.onchange=()=>show(Number(jump.value));
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(['ArrowRight','ArrowLeft',' ','Home','End'].includes(e.key)){
+  e.preventDefault();
+  if(e.key==='ArrowRight'||e.key===' ')show(current+1);
+  else if(e.key==='ArrowLeft')show(current-1);
+  else if(e.key==='Home')show(0);else show(slides.length-1);
+ }
+});
+window.addEventListener('hashchange',fromHash);fromHash();
+</script>
+</body>
+</html>

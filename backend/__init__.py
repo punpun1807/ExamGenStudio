@@ -1,0 +1,1 @@
+"""ExamGen Studio local application."""

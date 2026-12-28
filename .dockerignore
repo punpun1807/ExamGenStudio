@@ -1,0 +1,11 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+data
+dist
+r-library
+docs
+tests
+portable_tools

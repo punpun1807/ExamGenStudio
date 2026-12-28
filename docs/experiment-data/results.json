@@ -1,0 +1,358 @@
+{
+  "generation": {
+    "bank": 3000,
+    "codes": 24,
+    "questions": 12,
+    "min_distance": 8,
+    "seconds": 0.002602900000056252
+  },
+  "uniformity": [
+    {
+      "q": 2,
+      "fisher_yates": {
+        "samples": 500000,
+        "outcomes": 2,
+        "expected": 250000.0,
+        "chi2": 0.98,
+        "df": 1,
+        "p": 0.322198806162582
+      },
+      "rejection": {
+        "samples": 500000,
+        "outcomes": 1,
+        "expected": 500000.0,
+        "chi2": 0.0,
+        "df": 0,
+        "p": null
+      },
+      "direct": {
+        "samples": 500000,
+        "outcomes": 1,
+        "expected": 500000.0,
+        "chi2": 0.0,
+        "df": 0,
+        "p": null
+      }
+    },
+    {
+      "q": 3,
+      "fisher_yates": {
+        "samples": 500000,
+        "outcomes": 6,
+        "expected": 83333.33333333333,
+        "chi2": 3.0609520000000003,
+        "df": 5,
+        "p": 0.6905891964130393
+      },
+      "rejection": {
+        "samples": 500000,
+        "outcomes": 2,
+        "expected": 250000.0,
+        "chi2": 0.1568,
+        "df": 1,
+        "p": 0.6921199319709661
+      },
+      "direct": {
+        "samples": 500000,
+        "outcomes": 2,
+        "expected": 250000.0,
+        "chi2": 0.434312,
+        "df": 1,
+        "p": 0.50988066534394
+      }
+    },
+    {
+      "q": 4,
+      "fisher_yates": {
+        "samples": 500000,
+        "outcomes": 24,
+        "expected": 20833.333333333332,
+        "chi2": 33.178624,
+        "df": 23,
+        "p": 0.0780042941370605
+      },
+      "rejection": {
+        "samples": 500000,
+        "outcomes": 9,
+        "expected": 55555.555555555555,
+        "chi2": 7.723624,
+        "df": 8,
+        "p": 0.46092240862222844
+      },
+      "direct": {
+        "samples": 500000,
+        "outcomes": 9,
+        "expected": 55555.555555555555,
+        "chi2": 7.709296,
+        "df": 8,
+        "p": 0.4623697151718781
+      }
+    },
+    {
+      "q": 5,
+      "fisher_yates": {
+        "samples": 500000,
+        "outcomes": 120,
+        "expected": 4166.666666666667,
+        "chi2": 124.93647999999999,
+        "df": 119,
+        "p": 0.33664378678541756
+      },
+      "rejection": {
+        "samples": 500000,
+        "outcomes": 44,
+        "expected": 11363.636363636364,
+        "chi2": 60.301312,
+        "df": 43,
+        "p": 0.04169393121469062
+      },
+      "direct": {
+        "samples": 500000,
+        "outcomes": 44,
+        "expected": 11363.636363636364,
+        "chi2": 38.813472,
+        "df": 43,
+        "p": 0.6533657129209587
+      }
+    },
+    {
+      "q": 6,
+      "fisher_yates": {
+        "samples": 500000,
+        "outcomes": 720,
+        "expected": 694.4444444444445,
+        "chi2": 695.92864,
+        "df": 719,
+        "p": 0.7248829718006055
+      },
+      "rejection": {
+        "samples": 500000,
+        "outcomes": 265,
+        "expected": 1886.7924528301887,
+        "chi2": 270.66336,
+        "df": 264,
+        "p": 0.37579679169752667
+      },
+      "direct": {
+        "samples": 500000,
+        "outcomes": 265,
+        "expected": 1886.7924528301887,
+        "chi2": 274.75708,
+        "df": 264,
+        "p": 0.3117657693686276
+      }
+    },
+    {
+      "q": 7,
+      "fisher_yates": {
+        "samples": 500000,
+        "outcomes": 5040,
+        "expected": 99.2063492063492,
+        "chi2": 5091.40192,
+        "df": 5039,
+        "p": 0.2991579015358784
+      },
+      "rejection": {
+        "samples": 500000,
+        "outcomes": 1854,
+        "expected": 269.6871628910464,
+        "chi2": 1863.539032,
+        "df": 1853,
+        "p": 0.4271089715651503
+      },
+      "direct": {
+        "samples": 500000,
+        "outcomes": 1854,
+        "expected": 269.6871628910464,
+        "chi2": 1868.2407759999999,
+        "df": 1853,
+        "p": 0.39719484311918113
+      }
+    },
+    {
+      "q": 8,
+      "fisher_yates": {
+        "samples": 500000,
+        "outcomes": 40320,
+        "expected": 12.40079365079365,
+        "chi2": 40599.43168,
+        "df": 40319,
+        "p": 0.16167142763545897
+      },
+      "rejection": {
+        "samples": 500000,
+        "outcomes": 14833,
+        "expected": 33.70862266567788,
+        "chi2": 14762.711372,
+        "df": 14832,
+        "p": 0.6550729949684617
+      },
+      "direct": {
+        "samples": 500000,
+        "outcomes": 14833,
+        "expected": 33.70862266567788,
+        "chi2": 15336.155152000001,
+        "df": 14832,
+        "p": 0.0018746665014980333
+      }
+    }
+  ],
+  "codes": [
+    {
+      "q": 4,
+      "d": 2,
+      "greedy_size": 24,
+      "search_cap": 100,
+      "ball": "1",
+      "lower": "24",
+      "upper": "24"
+    },
+    {
+      "q": 4,
+      "d": 3,
+      "greedy_size": 5,
+      "search_cap": 100,
+      "ball": "7",
+      "lower": "4",
+      "upper": "12"
+    },
+    {
+      "q": 4,
+      "d": 4,
+      "greedy_size": 4,
+      "search_cap": 100,
+      "ball": "15",
+      "lower": "2",
+      "upper": "4"
+    },
+    {
+      "q": 6,
+      "d": 2,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "1",
+      "lower": "720",
+      "upper": "720"
+    },
+    {
+      "q": 6,
+      "d": 3,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "16",
+      "lower": "45",
+      "upper": "360"
+    },
+    {
+      "q": 6,
+      "d": 4,
+      "greedy_size": 36,
+      "search_cap": 100,
+      "ball": "56",
+      "lower": "13",
+      "upper": "120"
+    },
+    {
+      "q": 8,
+      "d": 2,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "1",
+      "lower": "40320",
+      "upper": "40320"
+    },
+    {
+      "q": 8,
+      "d": 3,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "29",
+      "lower": "1391",
+      "upper": "20160"
+    },
+    {
+      "q": 8,
+      "d": 4,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "141",
+      "lower": "286",
+      "upper": "6720"
+    },
+    {
+      "q": 10,
+      "d": 2,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "1",
+      "lower": "3628800",
+      "upper": "3628800"
+    },
+    {
+      "q": 10,
+      "d": 3,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "46",
+      "lower": "78887",
+      "upper": "1814400"
+    },
+    {
+      "q": 10,
+      "d": 4,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "286",
+      "lower": "12689",
+      "upper": "604800"
+    },
+    {
+      "q": 12,
+      "d": 2,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "1",
+      "lower": "479001600",
+      "upper": "479001600"
+    },
+    {
+      "q": 12,
+      "d": 3,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "67",
+      "lower": "7149278",
+      "upper": "239500800"
+    },
+    {
+      "q": 12,
+      "d": 4,
+      "greedy_size": 100,
+      "search_cap": 100,
+      "ball": "507",
+      "lower": "944777",
+      "upper": "79833600"
+    }
+  ],
+  "irt": [
+    {
+      "n": 500,
+      "m": 60,
+      "mse_a": 0.01451350672449283,
+      "mse_b": 0.025363542794794046,
+      "iterations": 60,
+      "converged": false,
+      "seconds": 0.6037033000002339
+    },
+    {
+      "n": 2000,
+      "m": 60,
+      "mse_a": 0.007657921346413329,
+      "mse_b": 0.007060782874152445,
+      "iterations": 49,
+      "converged": true,
+      "seconds": 0.5761742999998205
+    }
+  ],
+  "seconds": 62.77700289999984
+}
